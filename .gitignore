@@ -1,0 +1,16 @@
+# Never commit secrets
+.env
+.env.*
+*.pem
+*.key
+**/API_TOKENS/**
+**/USER_PRIVATE_DB/**
+**/secrets/**
+**/*credentials*
+**/*password*
+**/tokens.json
+node_modules/
+.DS_Store
+Thumbs.db
+*.sqlite
+*.sqlite-*

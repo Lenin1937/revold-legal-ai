@@ -1,0 +1,21 @@
+# Product overview — REVOLD Legal AI / CAUSYNTRA
+
+REVOLD Legal AI is the public brand and registration surface.  
+**CAUSYNTRA** is the Matter Workspace engine counsel use after sign-in.
+
+## Primary jobs
+
+1. Local-first U.S. law research (statutes / rules shelves)
+2. Case law reading and citation neighborhood via **OUR-graph**
+3. Matter desk: files, evidence paths, drafts, tracker, chat
+
+## Audience
+
+Attorneys and firms · law students · pro se petitioners · academic researchers
+
+## Not this product
+
+- Not LexisNexis / Lexis+
+- Not a PACER e-filing terminal
+- Not a Shepard’s / KeyCite replacement claim
+- Not legal advice
