@@ -1,34 +1,78 @@
-# REVOLD Legal AI (CAUSYNTRA) — Public Showcase
+<p align="center">
+  <img src="docs/assets/banner.svg" alt="REVOLD Legal AI — CAUSYNTRA" width="920" />
+</p>
 
-**Live product**
+<h1 align="center">REVOLD Legal AI <br/><sub>CAUSYNTRA · Public docs &amp; showcase</sub></h1>
+
+<p align="center">
+  <a href="https://lenin1937.github.io/revold-legal-ai/"><strong>GitHub Pages · About the project</strong></a>
+  ·
+  <a href="https://lexis.revold.us/">Landing</a>
+  ·
+  <a href="https://lexis-dashboard.revold.us/">Matter Workspace</a>
+</p>
+
+<p align="center">
+  <a href="https://airriseinc.com/">AIR RISE INC</a>
+  ·
+  <a href="https://revold.us/">REVOLD AI</a>
+  ·
+  <a href="https://blog.revold.us/">REVOLD Blog</a>
+  ·
+  <a href="https://github.com/Lenin1937/revold-blog">revold-blog repo</a>
+</p>
+
+---
+
+## Live product
 
 | Surface | URL |
 |--------|-----|
+| **GitHub Pages (this docs site)** | https://lenin1937.github.io/revold-legal-ai/ |
 | Landing / registration | https://lexis.revold.us/ |
 | Matter Workspace (CAUSYNTRA) | https://lexis-dashboard.revold.us/ |
-| Open Source page | https://lexis.revold.us/open-source |
+| Open Source hub | https://lexis.revold.us/open-source |
 | Get Access | https://lexis.revold.us/download |
 | Donate | https://lexis.revold.us/donate |
 
 **Contact:** [roman@revold.us](mailto:roman@revold.us)
 
+## Network backlinks (official)
+
+| Brand | URL | Role |
+|-------|-----|------|
+| **AIR RISE INC** | https://airriseinc.com/ | Parent organization |
+| **REVOLD AI / Club** | https://revold.us/ | Network hub |
+| **REVOLD Blog** | https://blog.revold.us/ | Editorial + engineering |
+| **revold-blog (GitHub)** | https://github.com/Lenin1937/revold-blog | Public WP/RSS showcase |
+| **REVOLD Legal AI** | https://lexis.revold.us/ | Legal Landing |
+| **CAUSYNTRA Matter** | https://lexis-dashboard.revold.us/ | Signed-in workspace |
+
+Ecosystem page: https://lenin1937.github.io/revold-legal-ai/ecosystem.html
+
 ## What this repository is
 
-A **public, professional documentation pack** for REVOLD Legal AI / CAUSYNTRA:
+A **professional public documentation pack** for REVOLD Legal AI / CAUSYNTRA:
 
-- product overview and high-level architecture notes
-- honesty / capability boundaries
-- usage links for counsel, students, pro se petitioners, and researchers
+- polished **GitHub Pages** site (banner, typography, structured docs)
+- product / architecture / honesty / usage explanations
+- ecosystem backlinks for partners and SEO reciprocity
 - contact + optional BNB donation address
 
 It is **not** a dump of the full private product tree, vault secrets, tenant matter files, or proprietary corpus stores.
 
-## What we make available (product)
+## Docs map
 
-- **U.S. Law Library** — local FTS shelves (U.S. Code and related free / public-domain sources)
-- **Case Law desk** — local corpus + **OUR-graph** citation neighborhood
-- **Matter Workspace** — matters, evidence paths, petition handoffs, tracker, chat
-- **Free-first path** — Free 200 MB Forever package; Token Vault only optional where credentials help
+| Page | Purpose |
+|------|---------|
+| [About](https://lenin1937.github.io/revold-legal-ai/) | Banner + overview + start path |
+| [Product](https://lenin1937.github.io/revold-legal-ai/product.html) | What we make available |
+| [Architecture](https://lenin1937.github.io/revold-legal-ai/architecture.html) | High-level map (no secrets) |
+| [Honesty](https://lenin1937.github.io/revold-legal-ai/honesty.html) | Capability boundaries |
+| [Usage](https://lenin1937.github.io/revold-legal-ai/usage.html) | How to get access |
+| [Ecosystem](https://lenin1937.github.io/revold-legal-ai/ecosystem.html) | Backlinks hub |
+
+Markdown sources also live under [`docs/`](docs/) (`PRODUCT.md`, `ARCHITECTURE.md`, `HONESTY.md`, `USAGE.md`).
 
 ## Honesty (non-negotiable)
 
@@ -39,45 +83,27 @@ It is **not** a dump of the full private product tree, vault secrets, tenant mat
 - Marketing copy is **not legal advice**
 - We do **not** invent street NAP / LocalBusiness schema without a verified public address
 
-## Get access (no risky public EXE required)
+## Get access
 
-1. Create an account: https://lexis.revold.us/register  
-2. Sign in: https://lexis.revold.us/login  
-3. Open Matter Workspace: https://lexis-dashboard.revold.us/  
+1. https://lexis.revold.us/register  
+2. https://lexis.revold.us/login  
+3. https://lexis-dashboard.revold.us/  
 
-Details: https://lexis.revold.us/download
-
-## Donate (optional)
-
-BNB Chain address:
+## Donate (optional · BNB Chain)
 
 ```text
 0xf99697d0005872583aA51469743A81E9Bd2e047d
 ```
 
-Only send on **BNB Chain**. Never share seed phrases. Page: https://lexis.revold.us/donate
-
-## Docs in this repo
-
-| Path | Purpose |
-|------|---------|
-| `docs/PRODUCT.md` | What CAUSYNTRA is |
-| `docs/ARCHITECTURE.md` | High-level surfaces (no secrets) |
-| `docs/HONESTY.md` | Capability honesty pack |
-| `docs/USAGE.md` | How to start using the live hosts |
-| `CONTACT.md` | Email + donation |
-| `SECURITY.md` | How to report security issues |
-| `CONTRIBUTING.md` | What we accept publicly |
-
-## Languages
-
-Product UI: **EN / ES / RU**. English legal text prevails where stated on the site.
+Only on **BNB Chain**. Page: https://lexis.revold.us/donate
 
 ## License
 
-Documentation in this repository is provided under the terms in `LICENSE`.  
-The live CAUSYNTRA product remains proprietary unless a specific file says otherwise.
+See [`LICENSE`](LICENSE). Proprietary product source remains unpublished unless a file says otherwise.
 
 ---
 
-© REVOLD Legal AI · Powered by CAUSYNTRA · Not affiliated with LexisNexis
+<p align="center">
+  © REVOLD Legal AI · Powered by CAUSYNTRA · Not affiliated with LexisNexis<br/>
+  <sub>PACER blocked · OUR-graph only · no DEMO_KEY</sub>
+</p>

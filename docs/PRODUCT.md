@@ -1,5 +1,7 @@
 # Product overview — REVOLD Legal AI / CAUSYNTRA
 
+> Polished HTML: [Product page on GitHub Pages](https://lenin1937.github.io/revold-legal-ai/product.html)
+
 REVOLD Legal AI is the public brand and registration surface.  
 **CAUSYNTRA** is the Matter Workspace engine counsel use after sign-in.
 
