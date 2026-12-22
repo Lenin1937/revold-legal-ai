@@ -10,11 +10,19 @@
   var foot = document.querySelector(".footer-inner");
   if (!foot || foot.getAttribute("data-eco") === "1") return;
   foot.setAttribute("data-eco", "1");
+  if (foot.querySelector(".footer-grid")) return;
   var eco = document.createElement("div");
   eco.className = "footer-grid";
   eco.innerHTML =
+    "<div><h4>Docs</h4><ul>" +
+    '<li><a href="index.html">About</a></li>' +
+    '<li><a href="craft.html">Craft</a></li>' +
+    '<li><a href="product.html">Product</a></li>' +
+    '<li><a href="honesty.html">Honesty</a></li>' +
+    "</ul></div>" +
     "<div><h4>Product</h4><ul>" +
     '<li><a href="https://lexis.revold.us/" rel="noopener">Landing</a></li>' +
+    '<li><a href="https://lexis.revold.us/social" rel="noopener">Social</a></li>' +
     '<li><a href="https://lexis-dashboard.revold.us/" rel="noopener">Matter Workspace</a></li>' +
     '<li><a href="https://lexis.revold.us/open-source" rel="noopener">Open Source hub</a></li>' +
     "</ul></div>" +
