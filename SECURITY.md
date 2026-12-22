@@ -25,3 +25,7 @@ Please do **not** open public GitHub issues for unpatched credential or auth byp
 
 This public repository must never contain API keys, JWT secrets, Vault DBs, PACER credentials, or DEMO_KEY stubs.
 If you find an accidental secret in a commit, email roman@revold.us immediately.
+
+## Reporting a Vulnerability
+
+Email `roman@revold.us`.
