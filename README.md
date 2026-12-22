@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/revold-github-banner.png" alt="REVOLD Legal AI — CAUSYNTRA" width="920" />
+  <img src="docs/assets/revold-github-banner.png" alt="REVOLD Legal AI — CAUSYNTRA legal intelligence workspace" width="920" />
 </p>
 
 <p align="center">
