@@ -1,8 +1,21 @@
 <p align="center">
-  <img src="docs/assets/banner.svg" alt="REVOLD Legal AI — CAUSYNTRA" width="920" />
+  <img src="docs/assets/revold-github-banner.png" alt="REVOLD Legal AI — CAUSYNTRA" width="920" />
+</p>
+
+<p align="center">
+  <img src="docs/assets/revold-logo-circle-transparent.png" alt="REVOLD Legal AI logo" width="120" />
 </p>
 
 <h1 align="center">REVOLD Legal AI <br/><sub>CAUSYNTRA · Public docs &amp; showcase</sub></h1>
+
+<p align="center">
+  <a href="https://lenin1937.github.io/revold-legal-ai/"><img src="https://img.shields.io/badge/GitHub%20Pages-About-0B1C2C?style=flat-square&logo=github&logoColor=2EE6C8" alt="GitHub Pages" /></a>
+  <a href="https://lexis.revold.us/"><img src="https://img.shields.io/badge/Landing-lexis.revold.us-1F6B60?style=flat-square" alt="Landing" /></a>
+  <a href="https://lexis-dashboard.revold.us/"><img src="https://img.shields.io/badge/Matter-lexis--dashboard-0B1C2C?style=flat-square" alt="Matter Workspace" /></a>
+  <a href="docs/HONESTY.md"><img src="https://img.shields.io/badge/PACER-blocked-9B1C1C?style=flat-square" alt="PACER blocked" /></a>
+  <a href="docs/HONESTY.md"><img src="https://img.shields.io/badge/OUR--graph-only-2EE6C8?style=flat-square&labelColor=0B1C2C" alt="OUR-graph only" /></a>
+  <a href="docs/HONESTY.md"><img src="https://img.shields.io/badge/DEMO__KEY-none-FFE566?style=flat-square&labelColor=0B1C2C&color=0B1C2C" alt="no DEMO_KEY" /></a>
+</p>
 
 <p align="center">
   <a href="https://lenin1937.github.io/revold-legal-ai/"><strong>GitHub Pages · About the project</strong></a>
