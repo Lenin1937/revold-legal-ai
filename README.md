@@ -113,6 +113,7 @@ It is **not** a dump of the full private product tree, vault secrets, tenant mat
 | [Honesty](https://lenin1937.github.io/revold-legal-ai/honesty.html) | Capability boundaries |
 | [Usage](https://lenin1937.github.io/revold-legal-ai/usage.html) | How to get access |
 | [Ecosystem](https://lenin1937.github.io/revold-legal-ai/ecosystem.html) | Backlinks hub |
+| [Accessibility](https://lenin1937.github.io/revold-legal-ai/accessibility.html) | Public access notes |
 
 Markdown sources also live under [`docs/`](docs/) (`PRODUCT.md`, `ARCHITECTURE.md`, `HONESTY.md`, `USAGE.md`, `CRAFT.md`).
 
