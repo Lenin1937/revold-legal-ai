@@ -19,6 +19,9 @@
 
 ## About us
 
+Longer note: [ABOUT.md](ABOUT.md) · Official directory: [BACKLINKS.md](BACKLINKS.md) · Accessibility: [ACCESSIBILITY.md](ACCESSIBILITY.md)
+
+
 **REVOLD Legal AI** builds **CAUSYNTRA** — a local-first legal desk for U.S. counsel, students, and researchers.
 
 Landing at [lexis.revold.us](https://lexis.revold.us/) is the public front door. After sign-in, Matter Workspace at [lexis-dashboard.revold.us](https://lexis-dashboard.revold.us/) is where the work happens: U.S. law shelves, case reading, matters, and grounded chat on our own corpus.
@@ -135,6 +138,21 @@ Markdown sources also live under [`docs/`](docs/) (`PRODUCT.md`, `ARCHITECTURE.m
 ```
 
 Only on **BNB Chain**. Page: https://lexis.revold.us/donate
+
+
+## Who we are
+
+REVOLD Legal AI is the public brand. CAUSYNTRA is the Matter Workspace behind it. The project is published in the AIR RISE INC / REVOLD network.
+
+## Our goal
+
+Provide a local-first U.S. legal research desk with published capability limits: PACER stays blocked, citation neighborhood is OUR-graph only, and marketing is not legal advice.
+
+## Open to everyone
+
+These About pages and the Landing at lexis.revold.us are public. Matter Workspace is the signed-in desk. The live product notes EN / ES / RU. These Pages themselves are English. Contact: roman@revold.us.
+
+Accessibility notes: [docs/accessibility.html](docs/accessibility.html) · [ACCESSIBILITY.md](ACCESSIBILITY.md)
 
 ## License
 
