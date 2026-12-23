@@ -57,6 +57,8 @@ A local-first U.S. legal research and matter desk that joins law library, case r
 - A [2026 PRWeb release](https://www.prweb.com/releases/corpius-launches-as-an-ai-enabled-business-operations-platform-developed-by-air-rise-inc-and-supported-by-revold-ai-302719482.html) describes CORPIUS as developed by AIR RISE INC and supported by REVOLD AI.
 - [revold.us](https://revold.us/) is the network hub.
 
+Contact: [roman@revold.us](mailto:roman@revold.us) · [Official links](BACKLINKS.md)
+
 <!-- about:end -->
 
 ---
