@@ -40,7 +40,7 @@ Contact: [roman@revold.us](mailto:roman@revold.us) · Parent: [AIR RISE INC](htt
 <p align="center">
   <a href="https://airriseinc.com/">AIR RISE INC</a>
   ·
-  <a href="https://revold.us/">REVOLD AI</a>
+  <a href="https://revold.app/">REVOLD AI</a>
   ·
   <a href="https://blog.revold.us/">REVOLD Blog</a>
   ·
