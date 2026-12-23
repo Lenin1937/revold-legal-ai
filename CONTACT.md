@@ -3,7 +3,7 @@
 - **Email:** [roman@revold.us](mailto:roman@revold.us)
 - **Landing contact page:** https://lexis.revold.us/contact
 - **GitHub Pages docs:** https://lenin1937.github.io/revold-legal-ai/
-- **Ecosystem / backlinks:** https://lenin1937.github.io/revold-legal-ai/ecosystem.html
+- **Official links:** https://lenin1937.github.io/revold-legal-ai/ecosystem.html
 - **Product support flow:** Landing → Contact (no invented public street NAP)
 
 ## Optional donation (BNB Chain)

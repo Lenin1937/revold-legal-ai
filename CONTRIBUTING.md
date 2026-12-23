@@ -4,11 +4,11 @@ We welcome:
 
 - typos / clarity fixes in `docs/` and `README.md`
 - additional honest FAQ wording (EN / ES / RU)
-- suggestions for SEO landing topics that stay within honesty rules
+- suggestions for topics the public pages should explain
 
 We do **not** accept:
 
-- patches that invent PACER / Shepard’s / KeyCite / DEMO_KEY capabilities
+- changes that claim features the live product does not have
 - uploads of private corpus, client matters, or credentials
 - full private product source dumps
 

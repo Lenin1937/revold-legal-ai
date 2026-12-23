@@ -28,7 +28,7 @@
     <path d="M1040 70 H1540"/>
   </g>
   <text x="80" y="150" fill="#E8F4F1" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="700">REVOLD Legal AI</text>
-  <text x="80" y="205" fill="#2EE6C8" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="600" letter-spacing="1.5">CAUSYNTRA · Local-first legal intelligence</text>
-  <text x="80" y="268" fill="#A8C0BB" font-family="Segoe UI, Arial, sans-serif" font-size="20">Public docs · Honest capabilities · Live product links</text>
+  <text x="80" y="205" fill="#2EE6C8" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="600" letter-spacing="1.5">CAUSYNTRA Â· Local-first legal intelligence</text>
+  <text x="80" y="268" fill="#A8C0BB" font-family="Segoe UI, Arial, sans-serif" font-size="20">Public docs Â· Honest capabilities Â· Live product links</text>
   <rect x="80" y="310" width="220" height="6" rx="3" fill="url(#amber)"/>
 </svg>

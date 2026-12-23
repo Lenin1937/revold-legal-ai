@@ -1,4 +1,4 @@
-# Official backlinks
+# Official links
 
 Use only these destinations as official REVOLD Legal AI / CAUSYNTRA presence.
 

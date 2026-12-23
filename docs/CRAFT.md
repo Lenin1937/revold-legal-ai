@@ -11,7 +11,7 @@ We build the surfaces people actually open:
 - Landing: https://lexis.revold.us/
 - Matter Workspace: https://lexis-dashboard.revold.us/
 
-New desks stay LOCAL-first. Optional tokens live in a submenu. Product claims cite public HTTPS hosts.
+New desks stay local-first. Product claims cite the public HTTPS sites.
 
 ## Refinement
 
@@ -23,7 +23,7 @@ Each pass looks at layout, contrast, motion, language coverage (EN / ES / RU), a
 
 ## Verification
 
-A change is not done because a local preview looks green. We check the same public routes twice, then search again for leftover failures. Honesty gates stay part of that check: PACER blocked · OUR-graph only · no DEMO_KEY.
+A change is not done because a local preview looks green. We check the same public routes twice, then search again for leftover failures. Checking that public text matches what the product really does is part of that pass.
 
 ## Bug fixes
 

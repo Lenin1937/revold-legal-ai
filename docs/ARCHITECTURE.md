@@ -3,23 +3,22 @@
 ```text
 Browser (EN/ES/RU)
    │
-   ├─ Landing  https://lexis.revold.us        (registration, SEO hubs)
-   │              JWT handoff
+   ├─ Landing  https://lexis.revold.us        (registration, public pages)
+   │              sign-in handoff
    └─ Matter   https://lexis-dashboard.revold.us
                  ├─ Case Law / Reader
                  ├─ U.S. Law Library
                  ├─ Matters / Evidence / Petition
-                 ├─ Tracker / Chat / Admin (role-gated)
-                 └─ same-origin API proxies
+                 └─ Tracker / Chat / Admin (role-gated)
 ```
 
 ## Design principles
 
-- **PUBLIC HTTPS first** for product claims (not loopback)
-- **LOCAL-first** tabs work without paid tokens; Token Vault is optional submenu only
-- **Fail-closed** auth across Landing ↔ Matter hosts
-- **Honesty gates** on connectors (PACER blocked, no DEMO_KEY)
+- **HTTPS public sites** are the reference for every product claim
+- **Local-first** tabs work without paid keys
+- **Closed by default:** the workspace requires sign-in
+- **No imitation connectors:** a feature that is not available is not presented as available
 
 ## What is intentionally omitted here
 
-Private deploy trees, database DSNs, Cloudflare tokens, vault slots, and corpus filesystem maps are not published in this repository.
+Deployment details, configuration, and corpus storage are not published in this repository.

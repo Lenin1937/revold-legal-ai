@@ -211,6 +211,7 @@ th, td {
 }
 th { color: var(--teal); font-weight: 700; }
 td { color: var(--ink-dim); }
+td a { overflow-wrap: anywhere; }
 tr:last-child td { border-bottom: 0; }
 
 .note {
@@ -263,6 +264,7 @@ tr:last-child td { border-bottom: 0; }
 
 @media (max-width: 720px) {
   .nav { width: 100%; }
+  .topbar { position: static; }
   .topbar-inner { flex-direction: column; align-items: flex-start; }
 }
 

@@ -69,30 +69,29 @@
   <main id="main" class="wrap" tabindex="-1" style="padding-top:1.5rem">
     <p class="eyebrow">Architecture</p>
     <h1>Public, high-level map</h1>
-    <p class="lead">Enough structure to evaluate the system — deliberately without credentials, DSNs, or private corpus paths.</p>
+    <p class="lead">Enough structure to evaluate the system — without configuration or deployment details.</p>
 
     <section class="section">
       <div class="tile" style="overflow-x:auto">
 <pre style="margin:0;color:#9fb4af;font-family:ui-monospace,monospace;font-size:0.88rem;line-height:1.45;white-space:pre">Browser (EN / ES / RU)
    │
    ├─ Landing   https://lexis.revold.us
-   │              registration · SEO hubs · JWT handoff
+   │              registration · public pages · sign-in handoff
    └─ Matter    https://lexis-dashboard.revold.us
                   Case Law · U.S. Law · Matters · Evidence
-                  Tracker · Chat · Admin (role-gated)
-                  same-origin API proxies</pre>
+                  Tracker · Chat · Admin (role-gated)</pre>
       </div>
     </section>
 
     <section class="section">
       <h2>Design principles</h2>
       <div class="grid">
-        <article class="tile"><h3>PUBLIC HTTPS first</h3><p>Product claims cite <code>lexis.revold.us</code> / <code>lexis-dashboard.revold.us</code> — not loopback.</p></article>
-        <article class="tile"><h3>LOCAL-first</h3><p>Primary tabs work without paid tokens. Token Vault is an optional submenu where credentials help.</p></article>
-        <article class="tile"><h3>Fail-closed auth</h3><p>Landing and Matter are separate hosts; anonymous Matter Sign-In is expected without a JWT handoff.</p></article>
-        <article class="tile"><h3>Honesty gates</h3><p>Connectors that would invent PACER / DEMO_KEY / vendor citators stay blocked or unlabeled.</p></article>
+        <article class="tile"><h3>Public HTTPS</h3><p>Product claims refer to <code>lexis.revold.us</code> and <code>lexis-dashboard.revold.us</code>.</p></article>
+        <article class="tile"><h3>Local-first</h3><p>Primary tabs work without paid keys. Adding your own keys is optional.</p></article>
+        <article class="tile"><h3>Closed by default</h3><p>Matter Workspace asks anonymous visitors to sign in.</p></article>
+        <article class="tile"><h3>No imitation connectors</h3><p>A feature that is not available is not presented as available.</p></article>
       </div>
-      <div class="note">Private deploy trees, vault slots, and corpus filesystem maps are intentionally omitted from this public repository.</div>
+      <div class="note">Deployment details, configuration, and corpus storage are not published in this repository.</div>
     </section>
   </main>
   <footer class="footer"><div class="footer-inner">

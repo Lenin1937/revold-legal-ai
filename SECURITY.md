@@ -5,7 +5,7 @@
 - Public Landing: `https://lexis.revold.us`
 - Matter Workspace: `https://lexis-dashboard.revold.us`
 
-## Reporting a vulnerability
+## Reporting a Vulnerability
 
 Email **roman@revold.us** with:
 
@@ -17,15 +17,11 @@ Please do **not** open public GitHub issues for unpatched credential or auth byp
 
 ## Out of scope / expected
 
-- PACER remains blocked by product policy — “cannot e-file PACER” is not a vulnerability
-- Anonymous Matter Sign-In gate is expected fail-closed across Landing ↔ Matter hosts
-- Soft-404 on unknown Landing paths is intentional (real HTTP 404)
+- Court e-filing is not offered; its absence is not a vulnerability
+- Matter Workspace asking anonymous visitors to sign in is expected behavior
+- Unknown Landing paths returning HTTP 404 is intentional
 
 ## Secrets
 
-This public repository must never contain API keys, JWT secrets, Vault DBs, PACER credentials, or DEMO_KEY stubs.
+This public repository must never contain API keys, signing secrets, databases, or account credentials.
 If you find an accidental secret in a commit, email roman@revold.us immediately.
-
-## Reporting a Vulnerability
-
-Email `roman@revold.us`.

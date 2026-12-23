@@ -17,7 +17,7 @@ Attorneys and firms · law students · pro se petitioners · academic researcher
 
 ## Not this product
 
-- Not LexisNexis / Lexis+
-- Not a PACER e-filing terminal
-- Not a Shepard’s / KeyCite replacement claim
+- Not affiliated with LexisNexis
+- Not a court e-filing terminal
+- Not a Shepard’s / KeyCite replacement
 - Not legal advice
