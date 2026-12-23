@@ -15,37 +15,49 @@
   <a href="docs/HONESTY.md"><img src="https://img.shields.io/badge/OUR--graph-only-2EE6C8?style=flat-square&labelColor=0B1C2C" alt="Citations: OUR-graph only" /></a>
 </p>
 
-## About us
+<!-- about:start -->
+## Who we are
 
-**REVOLD Legal AI** builds **CAUSYNTRA** — a local-first legal desk for U.S. counsel, students, and researchers.
+AIR RISE INC is a Staten Island, New York software development and technology consulting company. The live site is [airriseinc.com](https://airriseinc.com/). Related public products include [REVOLD AI](https://revold.app/), [REVOLD Blog](https://blog.revold.us/), [CORPIUS](https://corpius.net/), and [REVOLD Legal AI](https://lexis.revold.us/).
 
-Landing at [lexis.revold.us](https://lexis.revold.us/) is the public front door. After sign-in, Matter Workspace at [lexis-dashboard.revold.us](https://lexis-dashboard.revold.us/) is where the work happens: U.S. law shelves, case reading, matters, and grounded chat on our own corpus.
+We are a full-cycle team: we take an idea from strategy and design through engineering, launch, and long-term operation. We build for clients, and we build and run our own products, so the same standards are tested on systems we are responsible for every day.
 
-We state the limits openly. Citation links come from **our own graph (OUR-graph) only**; we do not offer or imitate a vendor citator.
+## Leadership
 
-More: [ABOUT.md](ABOUT.md) · [Accessibility](ACCESSIBILITY.md) · [Official links](BACKLINKS.md)
+**[Roman Kravchina](https://www.linkedin.com/in/roman-kravchina-07291a1b4/)** — CEO, DEV Department.
 
-Contact: [roman@revold.us](mailto:roman@revold.us) · Parent: [AIR RISE INC](https://airriseinc.com/) · Network: [revold.us](https://revold.us/)
+## Our mission
 
-<p align="center">
-  <a href="https://lenin1937.github.io/revold-legal-ai/"><strong>GitHub Pages · About the project</strong></a>
-  ·
-  <a href="https://lexis.revold.us/">Landing</a>
-  ·
-  <a href="https://lexis-dashboard.revold.us/">Matter Workspace</a>
-  ·
-  <a href="https://lexis.revold.us/social">Social</a>
-</p>
+Turn ideas into products, and products into scalable systems, without compromising quality, clarity, or vision. Across our own projects the aim is practical: put market data, business formation, legal research, and clear explanations within reach of people who have to make real decisions, and state the limits of each tool openly.
 
-<p align="center">
-  <a href="https://airriseinc.com/">AIR RISE INC</a>
-  ·
-  <a href="https://revold.app/">REVOLD AI</a>
-  ·
-  <a href="https://blog.revold.us/">REVOLD Blog</a>
-  ·
-  <a href="https://github.com/Lenin1937/revold-blog">revold-blog repo</a>
-</p>
+## This project: purpose and capabilities
+
+### REVOLD Legal AI (CAUSYNTRA)
+
+A local-first U.S. legal research and matter desk that joins law library, case research, evidence, and drafting. Live: [lexis.revold.us](https://lexis.revold.us/) · GitHub: [revold-legal-ai](https://github.com/Lenin1937/revold-legal-ai)
+
+**Purpose.** Give counsel, students, and researchers one auditable workspace where sources can be reviewed before anything is filed.
+
+**What it can do**
+
+- **U.S. Law Library:** search across U.S. Code titles, the Constitution, federal rules of procedure and evidence, and state penal gateways.
+- **Case Law and Authority Engine:** case reading and citation graphs built on our own corpus, with fail-closed PDF verification.
+- **Matter Workspace:** matters, Evidence Center with SHA-256 anchors, Petition Studio, and Live Log Book.
+- **Private AI:** local Ollama models and an encrypted (AES-256-GCM) token vault.
+- **Languages:** English, Spanish, and Russian.
+
+**Who it is for.** Attorneys, legal teams, law students, and researchers.
+
+**Limits.** Nothing here is legal advice. Citations come from our own graph only. Not affiliated with LexisNexis.
+
+## How it fits the network
+
+- AIR RISE INC designs, builds, and operates the products.
+- REVOLD AI covers market analytics; CORPIUS covers company formation; REVOLD Legal AI covers legal research; REVOLD Blog explains the subjects behind all three.
+- A [2026 PRWeb release](https://www.prweb.com/releases/corpius-launches-as-an-ai-enabled-business-operations-platform-developed-by-air-rise-inc-and-supported-by-revold-ai-302719482.html) describes CORPIUS as developed by AIR RISE INC and supported by REVOLD AI.
+- [revold.us](https://revold.us/) is the network hub.
+
+<!-- about:end -->
 
 ---
 
